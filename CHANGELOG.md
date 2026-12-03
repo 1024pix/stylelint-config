@@ -1,3 +1,9 @@
+## [6.0.3](https://github.com/1024pix/stylelint-config/compare/v6.0.2...v6.0.3) (2026-12-03)
+
+### :arrow_up: Montée de version
+
+- [#169](https://github.com/1024pix/stylelint-config/pull/169) Update dependency stylelint-order to v9 (root)
+
 ## [6.0.2](https://github.com/1024pix/stylelint-config/compare/v6.0.1...v6.0.2) (2026-11-23)
 
 ### :arrow_up: Montée de version
