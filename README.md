@@ -11,7 +11,7 @@ To ensure homogenity between all files, we share a few Stylelint configs in this
 Install the required dependencies:
 
 ```
-$ npm install --save-dev stylelint stylelint-config-standard-scss stylelint-config-prettier @1024pix/stylelint-config
+$ npm install --save-dev stylelint prettier @1024pix/stylelint-config
 ```
 
 Copy paste the following code to your .stylelintrc.json file content in your project:

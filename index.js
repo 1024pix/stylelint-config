@@ -1,7 +1,7 @@
 const propertiesOrder = require('./properties-order');
 
 module.exports = {
-  extends: ['stylelint-config-standard-scss'],
+  extends: ['stylelint-config-standard-scss', 'stylelint-prettier/recommended'],
   plugins: ['stylelint-order'],
   rules: {
     'order/properties-order': [propertiesOrder],
