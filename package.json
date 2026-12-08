@@ -12,11 +12,13 @@
     "lint:fix": "prettier --write ."
   },
   "peerDependencies": {
+    "prettier": "^3.0.0",
     "stylelint": "^18.0.0"
   },
   "dependencies": {
     "stylelint-config-standard-scss": "^18.0.0",
-    "stylelint-order": "^9.0.0"
+    "stylelint-order": "^9.0.0",
+    "stylelint-prettier": "5.1.0"
   },
   "devDependencies": {
     "prettier": "3.10.1"
