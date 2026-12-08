@@ -1,3 +1,9 @@
+# [7.0.0](https://github.com/1024pix/stylelint-config/compare/v6.0.3...v7.0.0) (2026-12-08)
+
+### :boom: BREAKING CHANGE
+
+- [#170](https://github.com/1024pix/stylelint-config/pull/170) Ajouter stylelint-prettier
+
 ## [6.0.3](https://github.com/1024pix/stylelint-config/compare/v6.0.2...v6.0.3) (2026-12-03)
 
 ### :arrow_up: Montée de version
