@@ -1,3 +1,9 @@
+## [7.0.1](https://github.com/1024pix/stylelint-config/compare/v7.0.0...v7.0.1) (2026-12-09)
+
+### :arrow_up: Montée de version
+
+- [#171](https://github.com/1024pix/stylelint-config/pull/171) Update Node.js to v26.14.0 (root)
+
 # [7.0.0](https://github.com/1024pix/stylelint-config/compare/v6.0.3...v7.0.0) (2026-12-08)
 
 ### :boom: BREAKING CHANGE
