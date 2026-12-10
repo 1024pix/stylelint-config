@@ -1,3 +1,9 @@
+## [7.0.2](https://github.com/1024pix/stylelint-config/compare/v7.0.1...v7.0.2) (2026-12-10)
+
+### :arrow_up: Montée de version
+
+- [#172](https://github.com/1024pix/stylelint-config/pull/172) Update actions/setup-node digest to 8fccf15 (.github/workflows)
+
 ## [7.0.1](https://github.com/1024pix/stylelint-config/compare/v7.0.0...v7.0.1) (2026-12-09)
 
 ### :arrow_up: Montée de version
