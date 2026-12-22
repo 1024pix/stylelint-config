@@ -1,3 +1,9 @@
+## [7.0.5](https://github.com/1024pix/stylelint-config/compare/v7.0.4...v7.0.5) (2026-12-22)
+
+### :arrow_up: Montée de version
+
+- [#175](https://github.com/1024pix/stylelint-config/pull/175) Update dependency prettier to v3.10.3 (root)
+
 ## [7.0.4](https://github.com/1024pix/stylelint-config/compare/v7.0.3...v7.0.4) (2026-12-14)
 
 ### :arrow_up: Montée de version
